@@ -1,7 +1,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Battery, Sun, Package, Lightbulb, CheckCircle } from "lucide-react";
-import solutionImage from "@/assets/solution-solar.jpg";
+import solutionImage from "@/assets/battery-prototype-inspection.jpeg";
 
 const steps = [
   {
@@ -109,7 +109,7 @@ export const Solution = () => {
             <div className="relative rounded-2xl overflow-hidden">
               <img
                 src={solutionImage}
-                alt="Solar powered community"
+                alt="A person examining the battery cells inside a yellow power prototype"
                 className="w-full h-[400px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />

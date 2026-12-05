@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Zap, Recycle } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import heroBg from "@/assets/hero-bg.jpg";
+import heroBg from "@/assets/battery-prototype-inspection.jpeg";
 
 export const Hero = () => {
   const scrollToSection = (href: string) => {

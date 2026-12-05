@@ -1,5 +1,7 @@
 import { ArrowRight, BatteryCharging, ClipboardCheck, Handshake, Recycle, ShieldCheck, Sun } from "lucide-react";
 import { ActionLink, Eyebrow, PageIntro, SectionHeading } from "@/components/SitePrimitives";
+import batteryTesting from "@/assets/battery-cells-multimeter.jpeg";
+import batterySorting from "@/assets/battery-cells-labeled.jpeg";
 
 const steps = [
   { icon: Recycle, title: "Collect with care", copy: "People and organisations can share what they have and get safe-handling guidance for their area." },
@@ -28,6 +30,15 @@ export default function HowItWorks() {
         <div className="site-width split">
           <div className="split__copy"><Eyebrow>Safety is a practice</Eyebrow><h2>Second life only makes sense when it’s a safe one.</h2><p>Battery cells are not interchangeable, and age alone doesn’t tell the whole story. Their condition, handling and intended use all matter.</p><ul className="check-list"><li><ShieldCheck size={18} />Screen each cell against a documented, approved process.</li><li><ShieldCheck size={18} />Keep cells that fail or raise questions out of reuse.</li><li><ShieldCheck size={18} />Use product-specific instructions and clear support guidance.</li></ul></div>
           <div className="safety-panel"><div className="safety-panel__icon"><ShieldCheck size={34} aria-hidden="true" /></div><h3>Tested before it’s trusted.</h3><p>Only cells that pass the appropriate safety checks can move on to reuse.</p></div>
+        </div>
+      </section>
+      <section className="section section--paper">
+        <div className="site-width">
+          <SectionHeading eyebrow="A closer look" title="The work behind a second life.">A glimpse of the cells and tools involved in assessing batteries for potential reuse.</SectionHeading>
+          <div className="media-gallery media-gallery--two">
+            <figure className="media-gallery__item"><img src={batteryTesting} alt="Battery cells arranged beside a multimeter and test leads" loading="lazy" /><figcaption>Battery cells and testing equipment</figcaption></figure>
+            <figure className="media-gallery__item"><img src={batterySorting} alt="Rows of battery cells with handwritten voltage labels" loading="lazy" /><figcaption>Battery cells organised and labelled</figcaption></figure>
+          </div>
         </div>
       </section>
       <section className="section section--sage">

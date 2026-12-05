@@ -1,6 +1,6 @@
 import { ArrowDown, ArrowRight, BatteryCharging, CircleHelp, HandHeart, Recycle, Sun, Trophy, Zap } from "lucide-react";
 import fridahPhoto from "@/assets/fridah.jpeg";
-import wastePhoto from "@/assets/ewaste-recovery.png";
+import wastePhoto from "@/assets/recovered-battery-cells.jpeg";
 import { ActionLink, Eyebrow, PhotoFigure, SectionHeading } from "@/components/SitePrimitives";
 
 const steps = [
@@ -37,7 +37,7 @@ export default function Index() {
             <p>Usable lithium batteries are often treated as waste, while households and small businesses can still face gaps in reliable electricity. WattsForAll works at the point where those stories meet: recovering what can be used and turning it into portable power.</p>
             <ActionLink to="/about" variant="text">Meet WattsForAll</ActionLink>
           </div>
-          <PhotoFigure src={wastePhoto} alt="Illustrative view of a technician sorting discarded phones and electronics at a recovery workbench" caption="A difficult material story, told with care." note="E-waste recovery" />
+          <PhotoFigure src={wastePhoto} alt="Rows of recovered battery cells arranged for review" caption="Recovered battery cells, ready for careful assessment." note="Battery recovery" />
         </div>
       </section>
 
