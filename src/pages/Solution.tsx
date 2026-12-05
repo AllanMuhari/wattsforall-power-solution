@@ -1,5 +1,5 @@
 import { BatteryCharging, Lightbulb, Radio, Smartphone, Zap } from "lucide-react";
-import powerPhoto from "@/assets/hero-bg.jpg";
+import powerPhoto from "@/assets/battery-prototype-inspection.jpeg";
 import { ActionLink, Eyebrow, PageIntro, PhotoFigure, SectionHeading } from "@/components/SitePrimitives";
 
 const solutions = [
@@ -14,7 +14,7 @@ export default function Solution() {
       <PageIntro eyebrow="Solutions" title="Power designed around real life." copy="Portable power solutions for the small, essential things that help a home or business keep going—shaped around what people actually need." />
       <section className="section section--paper"><div className="site-width split">
         <div className="split__copy"><Eyebrow>Useful before impressive</Eyebrow><h2>Start with the question: what needs power?</h2><p>It could be a light at home, a phone for the next day or a small business tool. Start with the routine, then choose a solution that fits.</p><div className="tag-row"><span className="tag"><Lightbulb size={14} /> Lighting</span><span className="tag"><Smartphone size={14} /> Phones</span><span className="tag"><Radio size={14} /> Radios</span></div><ActionLink to="/contact" variant="secondary">Tell us what you need</ActionLink></div>
-        <PhotoFigure src={powerPhoto} alt="A person holding a phone in the warm light beside a solar panel" caption="Power in the context of everyday life." note="Everyday energy" />
+        <PhotoFigure src={powerPhoto} alt="A person examining the battery cells inside a yellow power prototype" caption="A closer look at a battery power prototype." note="Our work" />
       </div></section>
       <section className="section"><div className="site-width"><SectionHeading eyebrow="Needs before products" title="Start with the person and the purpose.">Explore common power needs and the options that can support them.</SectionHeading>
         <div className="card-grid">{solutions.map(({ icon: Icon, title, label, description }) => <article className="solution-card" key={title}>
